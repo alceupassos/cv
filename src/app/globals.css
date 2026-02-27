@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Common Fonts */
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Lato', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  /* English V1 Colors */
+  --color-en-primary: #2563EB;
+  --color-en-background-light: #F5F5F0;
+  --color-en-background-dark: #18181B;
+  --color-en-surface-light: #FFFFFF;
+  --color-en-surface-dark: #27272A;
+  --color-en-text-light: #333333;
+  --color-en-text-dark: #E4E4E7;
+
+  /* Portuguese V2 Colors */
+  --color-pt-primary: #1A2E44;
+  --color-pt-secondary: #C5A065;
+  --color-pt-background-light: #F8F9FA;
+  --color-pt-background-dark: #0F172A;
+  --color-pt-card-light: #FFFFFF;
+  --color-pt-card-dark: #1E293B;
+  --color-pt-text-light: #333333;
+  --color-pt-text-dark: #E2E8F0;
+  --color-pt-muted-light: #64748B;
+  --color-pt-muted-dark: #94A3B8;
+
+  /* English V3 Retro Colors */
+  --color-retro-primary: #3b2f2f;
+  --color-retro-secondary: #d35400; /* rusted orange */
+  --color-retro-background-light: #f4ecd8; /* sepia paper */
+  --color-retro-background-dark: #eae0c8; /* darker paper */
+  --color-retro-card-light: #fdfaf0;
+  --color-retro-card-dark: #f0e6d2;
+  --color-retro-text-light: #4a3c31; /* burnt dark brown */
+  --color-retro-text-dark: #3b2f2f;
+  --color-retro-muted-light: #8e7f70;
+  --color-retro-muted-dark: #7a6a5a;
+  
+  /* Nana Banana Landing Colors */
+  --color-cosmic-bg: #0D0D1A;
+  --color-cosmic-purple: #8A2BE2;
+  --color-cosmic-glow: #4B0082;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cosmic Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes glow {
+  0% { box-shadow: 0 0 15px var(--color-cosmic-glow); }
+  50% { box-shadow: 0 0 30px var(--color-cosmic-purple); }
+  100% { box-shadow: 0 0 15px var(--color-cosmic-glow); }
+}
+.animate-glow {
+  animation: glow 3s ease-in-out infinite;
+}
